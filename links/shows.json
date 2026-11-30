@@ -1,0 +1,29 @@
+{
+	"format": "library",
+	"metadata": {
+		"name": "Shows",
+		"type": "collection",
+		"tags": [
+			"smoosic",
+			"shows",
+			"plays",
+			"movies"
+		]
+	},
+	"children": [
+		{
+			"format": "library",
+			"metadata": {
+				"name": "LOTR"
+			},
+			"url": "https://smoosic.github.io/SmoScores/links/lotr.json"
+		},
+		{
+			"format": "library",
+			"metadata": {
+				"name": "Peter Pan"
+			},
+			"url": "https://smoosic.github.io/SmoScores/links/peterpan.json"
+		}
+	]
+}

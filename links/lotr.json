@@ -1,0 +1,20 @@
+{
+	"format": "library",
+	"metadata": {
+		"name": "LOTR",
+		"type": "collection",
+		"tags": [
+			"smoosic",
+			"shows"
+		]
+	},
+	"children": [
+		{
+			"format": "smoosic",
+			"metadata": {
+				"name": "FOTR"
+			},
+			"url": "https://smoosic.github.io/SmoScores/shows/LOTR/FOTR.smz"
+		}
+	]
+}

@@ -1,6 +1,6 @@
 {
 	"metadata": {
-		"name": "Handel''s Messiah",
+		"name": "Handel's Messiah",
 		"type": "work",
 		"tags": [
 			"Sacred Oratorio",
@@ -12,7 +12,7 @@
 	"format": "library",
 	"children": [
 		{
-			"url": "https://smoosic.github.io/SmoScores/messiah/Messiah-I-1.json",
+			"url": "https://smoosic.github.io/SmoScores/messiah/Messiah-I-1.smz",
 			"format": "smoosic",
 			"metadata": {
 				"name": "Sinfonia",
@@ -21,7 +21,7 @@
 			}
 		},
 		{
-			"url": "https://smoosic.github.io/SmoScores/messiah/Messiah-I-2.json",
+			"url": "https://smoosic.github.io/SmoScores/messiah/Messiah-I-2.smz",
 			"format": "smoosic",
 			"metadata": {
 				"name": "Recitativo: Comfort ye, my people",

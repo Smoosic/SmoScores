@@ -10,34 +10,35 @@
 		]
 	},
 	"children": [
-    {
+		{
 			"format": "smoosic",
 			"metadata": {
 				"name": "Come Sunday",
 				"composer": "Duke Ellington",
-        "tags": [
+				"tags": [
 					"Religiouss"
 				]
 			},
-			"url": "https://smoosic.github.io/SmoScores/soprano/ComeSunday.json"
+			"url": "https://smoosic.github.io/SmoScores/soprano/ComeSunday.smz"
 		},
-    {
+		{
 			"format": "smoosic",
 			"metadata": {
 				"name": "Laudamus Te",
-				"composer": "Vivaldi"
+				"composer": "Vivaldi",
+				"tags": [
+					"Religious"
+				]
 			},
-      "tags": [
-					"Religiouss"
-			],
-			"url": "https://smoosic.github.io/SmoScores/soprano/LaudamusTrumpetSoprano.json"
-		}, {
+			"url": "https://smoosic.github.io/SmoScores/soprano/LaudamusTrumpetSoprano.smz"
+		},
+		{
 			"format": "smoosic",
 			"metadata": {
 				"name": "There is a Balm in Gilead",
 				"composer": "Trad, transcribed from performance"
 			},
-			"url": "https://smoosic.github.io/SmoScores/soprano/ThereIsABalm.json"
+			"url": "https://smoosic.github.io/SmoScores/soprano/ThereIsABalm.smz"
 		},
 		{
 			"format": "smoosic",
@@ -48,8 +49,9 @@
 					"Art Songs"
 				]
 			},
-			"url": "https://smoosic.github.io/SmoScores/soprano/Solovey.json"
-		}, {
+			"url": "https://smoosic.github.io/SmoScores/soprano/Solovey.smz"
+		},
+		{
 			"format": "smoosic",
 			"metadata": {
 				"name": "Postillion-Lied",
@@ -58,7 +60,7 @@
 					"Art Songs"
 				]
 			},
-			"url": "https://smoosic.github.io/SmoScores/soprano/Postillionlied.json"
+			"url": "https://smoosic.github.io/SmoScores/soprano/Postillionlied.smz"
 		},
 		{
 			"format": "smoosic",
@@ -66,7 +68,7 @@
 				"name": "Gesu Bambino",
 				"composer": "Pietro Yon"
 			},
-			"url": "https://smoosic.github.io/SmoScores/soprano/Gesu Bambino.json"
+			"url": "https://smoosic.github.io/SmoScores/soprano/Gesu Bambino.smz"
 		}
 	]
 }

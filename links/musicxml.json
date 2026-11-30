@@ -5,7 +5,9 @@
 		"type": "collection",
 		"tags": [
 			"musicxml.com",
-			"mxml", "finale", "testing"
+			"mxml",
+			"finale",
+			"testing"
 		]
 	},
 	"children": [
@@ -38,7 +40,9 @@
 			"metadata": {
 				"name": "An Chloe",
 				"composer": "WA Mozart",
-        "tags":["Art Songs"]
+				"tags": [
+					"Art Songs"
+				]
 			},
 			"url": "https://smoosic.github.io/SmoScores/Mozart_AnChloe.xml"
 		},
@@ -57,6 +61,70 @@
 				"composer": "Robert Schumann"
 			},
 			"url": "https://smoosic.github.io/SmoScores/Dichterliebe01.xml"
+		},
+		{
+			"format": "mxml",
+			"metadata": {
+				"name": "Excerpt from Clarinet Quintet, K. 581",
+				"composer": "Wolfgang Amadeus Mozart"
+			},
+			"url": "https://smoosic.github.io/SmoScores/MozartTrio.xml"
+		},
+		{
+			"format": "mxml",
+			"metadata": {
+				"name": "Bilongo (Mandinga)",
+				"composer": "Rodriguez/Palmieri/Newman"
+			},
+			"url": "https://smoosic.github.io/SmoScores/xml/Bilongo (Mandinga).xml"
+		},
+		{
+			"format": "mxml",
+			"metadata": {
+				"name": "child who drums",
+				"composer": "Aaron Newman"
+			},
+			"url": "https://smoosic.github.io/SmoScores/xml/child who drums.xml"
+		},
+		{
+			"format": "mxml",
+			"metadata": {
+				"name": "Duet - mambo",
+				"composer": "Aaron"
+			},
+			"url": "https://smoosic.github.io/SmoScores/xml/Duet - mambo.xml"
+		},
+		{
+			"format": "mxml",
+			"metadata": {
+				"name": "Invention No. 1",
+				"composer": "JS Bach"
+			},
+			"url": "https://smoosic.github.io/SmoScores/xml/Invention No1.xml"
+		},
+		{
+			"format": "mxml",
+			"metadata": {
+				"name": "Gnossienne No. 3 (uncompressed)",
+				"composer": "Erik Satie"
+			},
+			"url": "https://smoosic.github.io/SmoScores/xml/lg-177775783.xml"
+		},
+		{
+			"format": "mxml",
+			"metadata": {
+				"name": "Postillionlied",
+				"composer": "Franz Grothe"
+			},
+			"url": "https://smoosic.github.io/SmoScores/xml/Postillionlied.xml"
+		},
+		{
+			"format": "mxml",
+			"metadata": {
+				"name": "Solovey",
+				"composer": "Folks"
+			},
+			"url": "https://smoosic.github.io/SmoScores/xml/Solovey.xml"
 		}
 	]
 }
