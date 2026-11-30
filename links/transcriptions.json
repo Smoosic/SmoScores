@@ -11,7 +11,7 @@
 	},
 	"children": [
 		{
-			"url": "https://smoosic.github.io/SmoScores/Yama2.json",
+			"url": "https://smoosic.github.io/SmoScores/Yama2.smz",
 			"format": "smoosic",
 			"metadata": {
 				"name": "Yama",
@@ -27,6 +27,6 @@
 				"artist": "Charlie Parker"
 			},
 			"url": "https://smoosic.github.io/SmoScores/links/cptranscriptions.json"
-		}		
+		}
 	]
 }

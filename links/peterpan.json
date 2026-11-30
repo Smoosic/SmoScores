@@ -1,0 +1,53 @@
+{
+	"format": "library",
+	"metadata": {
+		"name": "Peter Pan",
+		"type": "collection",
+		"tags": [
+			"smoosic",
+			"shows"
+		]
+	},
+	"children": [
+		{
+			"format": "smoosic",
+			"metadata": {
+				"name": "By The Beautiful Sea",
+				"composer": "Carrol/Atteridge"
+			},
+			"url": "https://smoosic.github.io/SmoScores/shows/PeterPan/ByTheBeautifulSeaA.smz"
+		},
+		{
+			"format": "smoosic",
+			"metadata": {
+				"name": "with-cat-like",
+				"composer": "Gilbert and Sullivan"
+			},
+			"url": "https://smoosic.github.io/SmoScores/shows/PeterPan/CatLikeTread.smz"
+		},
+		{
+			"format": "smoosic",
+			"metadata": {
+				"name": "LooppdyLoo",
+				"composer": "Trad."
+			},
+			"url": "https://smoosic.github.io/SmoScores/shows/PeterPan/LoopdyLoo.smz"
+		},
+		{
+			"format": "smoosic",
+			"metadata": {
+				"name": "Neverlanders",
+				"composer": "Trad."
+			},
+			"url": "https://smoosic.github.io/SmoScores/shows/PeterPan/Neverlanders.smz"
+		},
+		{
+			"format": "smoosic",
+			"metadata": {
+				"name": "Pirate King",
+				"composer": "Gilbert Sullivan"
+			},
+			"url": "https://smoosic.github.io/SmoScores/shows/PeterPan/PirateKingG.smz"
+		}
+	]
+}

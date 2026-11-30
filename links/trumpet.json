@@ -10,7 +10,7 @@
 		]
 	},
 	"children": [
-    {
+		{
 			"format": "smoosic",
 			"metadata": {
 				"name": "Bach Cantata BMV 68 for Trumpet and Piano",
@@ -19,8 +19,8 @@
 					"Trumpet organ"
 				]
 			},
-			"url": "https://smoosic.github.io/SmoScores/trumpet/BachCantataBMV68.json"
-		}	,
+			"url": "https://smoosic.github.io/SmoScores/trumpet/BachCantataBMV68.smz"
+		},
 		{
 			"format": "smoosic",
 			"metadata": {
@@ -30,7 +30,7 @@
 					"Trumpet Duet"
 				]
 			},
-			"url": "https://smoosic.github.io/SmoScores/trumpet/Fireworks - trumpets.json"
+			"url": "https://smoosic.github.io/SmoScores/trumpet/Fireworks - trumpets.smz"
 		},
 		{
 			"format": "smoosic",
@@ -38,42 +38,47 @@
 				"name": "Hymn to Freedom",
 				"composer": "Oscar Peterson"
 			},
-			"url": "https://smoosic.github.io/SmoScores/trumpet/HymnFreedom.json"
-		}, {
+			"url": "https://smoosic.github.io/SmoScores/trumpet/HymnFreedom.smz"
+		},
+		{
 			"format": "smoosic",
 			"metadata": {
 				"name": "Duet in Mambo Style",
 				"composer": "Newman"
 			},
-			"url": "https://smoosic.github.io/SmoScores/trumpet/Duet-mambo.json"
-		}, {
+			"url": "https://smoosic.github.io/SmoScores/trumpet/Duet-mambo.smz"
+		},
+		{
 			"format": "smoosic",
 			"metadata": {
 				"name": "Duet in a Classical Style",
 				"composer": "Newman"
 			},
-			"url": "https://smoosic.github.io/SmoScores/trumpet/duet-neoclassical.json"
-		},  {
+			"url": "https://smoosic.github.io/SmoScores/trumpet/duet-neoclassical.smz"
+		},
+		{
 			"format": "smoosic",
 			"metadata": {
 				"name": "Duet in a Pre-Baroque Style",
 				"composer": "Newman"
 			},
-			"url": "https://smoosic.github.io/SmoScores/trumpet/duet-prebaroque.json"
-		}, {
+			"url": "https://smoosic.github.io/SmoScores/trumpet/duet-prebaroque.smz"
+		},
+		{
 			"format": "smoosic",
 			"metadata": {
 				"name": "Sonata 3rd mvmt",
 				"composer": "Telemann"
 			},
-			"url": "https://smoosic.github.io/SmoScores/trumpet/TelemannSonata3rd.json"
-		},  {
+			"url": "https://smoosic.github.io/SmoScores/trumpet/TelemannSonata3rd.smz"
+		},
+		{
 			"format": "smoosic",
 			"metadata": {
 				"name": "World Peace Prayer (Death to Life)",
 				"composer": "Mary Haugen"
 			},
-			"url": "https://smoosic.github.io/SmoScores/hymns/WorldPeacePrayer.json"
+			"url": "https://smoosic.github.io/SmoScores/hymns/WorldPeacePrayer.smz"
 		},
 		{
 			"format": "smoosic",
@@ -81,8 +86,9 @@
 				"name": "There is a Balm in Gilead",
 				"composer": "Traditional"
 			},
-			"url": "https://smoosic.github.io/SmoScores/hymns/balm.json"
-		}, {
+			"url": "https://smoosic.github.io/SmoScores/hymns/balm.smz"
+		},
+		{
 			"format": "smoosic",
 			"metadata": {
 				"name": "Hyfrydol",
@@ -91,7 +97,61 @@
 					"Hymn Trumpets"
 				]
 			},
-			"url": "https://smoosic.github.io/SmoScores/hymns/Hyfrydol.json"
+			"url": "https://smoosic.github.io/SmoScores/hymns/Hyfrydol.smz"
+		},
+		{
+			"format": "smoosic",
+			"metadata": {
+				"name": "2 Minute Alleluia",
+				"tags": [
+					"trumpet"
+				]
+			},
+			"url": "https://smoosic.github.io/SmoScores/trumpet/2min.smz"
+		},
+		{
+			"format": "smoosic",
+			"metadata": {
+				"name": "A Mighty Fortress (descant)",
+				"tags": [
+					"trumpet",
+					"hymn"
+				]
+			},
+			"url": "https://smoosic.github.io/SmoScores/trumpet/A Mighty Fortress.smz"
+		},
+		{
+			"format": "smoosic",
+			"metadata": {
+				"name": "Bach Air for Organ and Trumpet",
+				"tags": [
+					"trumpet",
+					"organ"
+				]
+			},
+			"url": "https://smoosic.github.io/SmoScores/trumpet/BachAirOrganTpt.smz"
+		},
+		{
+			"format": "smoosic",
+			"metadata": {
+				"name": "Beethoven Op. 21",
+				"composer": "Beethoven",
+				"tags": [
+					"trumpet"
+				]
+			},
+			"url": "https://smoosic.github.io/SmoScores/trumpet/BeethovenOp21.smz"
+		},
+		{
+			"format": "smoosic",
+			"metadata": {
+				"name": "La Fiesta Mexicana",
+				"composer": "H. Owen Reed",
+				"tags": [
+					"trumpet"
+				]
+			},
+			"url": "https://smoosic.github.io/SmoScores/trumpet/LaFiestaMexicana.smz"
 		}
 	]
 }

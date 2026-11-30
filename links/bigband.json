@@ -7,41 +7,96 @@
 			"smoosic",
 			"arrangements",
 			"big band",
-      "free"
+			"free"
 		]
 	},
 	"children": [
-    {
+		{
 			"format": "smoosic",
 			"metadata": {
 				"name": "Plena para Tres Niños",
 				"composer": "Aaron Newman",
 				"tags": [
-					"smoosic","arrangments","bigband"
+					"smoosic",
+					"arrangments",
+					"bigband"
 				]
 			},
-			"url": "https://smoosic.github.io/SmoScores/bigband/Plena.json"
-		}	, {
+			"url": "https://smoosic.github.io/SmoScores/bigband/Plena.smz"
+		},
+		{
 			"format": "smoosic",
 			"metadata": {
 				"name": "Child Who Drums",
 				"composer": "Aaron Newman",
 				"tags": [
-					"smoosic","arrangments","bigband", "Christmas"
+					"smoosic",
+					"arrangments",
+					"bigband",
+					"Christmas"
 				]
 			},
-			"url": "https://smoosic.github.io/SmoScores/bigband/child who drums.json"
-		}	,
+			"url": "https://smoosic.github.io/SmoScores/bigband/child who drums.smz"
+		},
 		{
 			"format": "smoosic",
 			"metadata": {
 				"name": "Bilongo (Mandinga)",
 				"composer": "Fife Rodriguez",
 				"tags": [
-					"bigband", "arrangement"
+					"bigband",
+					"arrangement"
 				]
 			},
-      "url": "https://smoosic.github.io/SmoScores/bigband/Bilongo-Mandinga.json"
-    }
+			"url": "https://smoosic.github.io/SmoScores/bigband/Bilongo-Mandinga.smz"
+		},
+		{
+			"format": "smoosic",
+			"metadata": {
+				"name": "Caravan (winds)",
+				"composer": "Ellington",
+				"tags": [
+					"bigband",
+					"arrangement"
+				]
+			},
+			"url": "https://smoosic.github.io/SmoScores/bigband/Caravan-winds.smz"
+		},
+		{
+			"format": "smoosic",
+			"metadata": {
+				"name": "Caravan (sauce)",
+				"composer": "Ellington",
+				"tags": [
+					"bigband",
+					"arrangement"
+				]
+			},
+			"url": "https://smoosic.github.io/SmoScores/bigband/Caravan-sauce.smz"
+		},
+		{
+			"format": "smoosic",
+			"metadata": {
+				"name": "Danzon-sauce",
+				"composer": "Oscar Hernandez",
+				"tags": [
+					"bigband",
+					"arrangement"
+				]
+			},
+			"url": "https://smoosic.github.io/SmoScores/bigband/Danzon-sauce.smz"
+		},
+		{
+			"format": "smoosic",
+			"metadata": {
+				"name": "Poinciana",
+				"composer": "Simon and Bernier",
+				"tags": [
+					"bigband",
+					"arrangement"
+				]
+			},
+			"url": "https://smoosic.github.io/SmoScores/bigband/Poinciana.smz"
+		}
 	]
 }

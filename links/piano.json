@@ -20,8 +20,9 @@
 					"bach"
 				]
 			},
-			"url": "https://smoosic.github.io/SmoScores/piano/BachInvention.json"
-		}, {
+			"url": "https://smoosic.github.io/SmoScores/piano/BachInvention.smz"
+		},
+		{
 			"format": "smoosic",
 			"metadata": {
 				"name": "Bach Well-Tempered Clavier",
@@ -31,8 +32,9 @@
 					"bach"
 				]
 			},
-			"url": "https://smoosic.github.io/SmoScores/piano/BachWTC-3.json"
-		}, {
+			"url": "https://smoosic.github.io/SmoScores/piano/Bach WTC-3.smz"
+		},
+		{
 			"format": "smoosic",
 			"metadata": {
 				"name": "The Entertainer",
@@ -40,11 +42,12 @@
 				"tags": [
 					"keyboard",
 					"joplin",
-          "stride"
+					"stride"
 				]
 			},
-			"url": "https://smoosic.github.io/SmoScores/piano/Joplin-Entertainer.json"
-		}, {
+			"url": "https://smoosic.github.io/SmoScores/piano/Joplin-Entertainer.smz"
+		},
+		{
 			"format": "smoosic",
 			"metadata": {
 				"name": "Gnossienne No. 3",
@@ -53,7 +56,29 @@
 					"Art Songs"
 				]
 			},
-			"url": "https://smoosic.github.io/SmoScores/piano/Gnossienne3-3.json"
+			"url": "https://smoosic.github.io/SmoScores/piano/Gnossienne3-3.smz"
+		},
+		{
+			"format": "smoosic",
+			"metadata": {
+				"name": "20 seconds with Paul",
+				"composer": "Aaron",
+				"tags": [
+					"piano"
+				]
+			},
+			"url": "https://smoosic.github.io/SmoScores/piano/20seconds.smz"
+		},
+		{
+			"format": "smoosic",
+			"metadata": {
+				"name": "Gymnopedie No. 1",
+				"composer": "Satie",
+				"tags": [
+					"piano"
+				]
+			},
+			"url": "https://smoosic.github.io/SmoScores/piano/Gymnopedie No 1 (8).smz"
 		}
-  ]
+	]
 }
